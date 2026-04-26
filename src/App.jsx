@@ -1,7 +1,12 @@
+import Books from "./components/Books";
+import Layouts from "./Layouts/Layouts";
+
 function App() {
   return (
     <>
-      <h1>Book App Starting files</h1>
+      <Layouts>
+        <Books/>
+      </Layouts>
     </>
   );
 }
